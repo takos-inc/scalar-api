@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "scalar-api",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "developer",
+  "tags": [
+    "developer",
+    "openapi",
+    "api",
+    "rest",
+    "documentation"
+  ],
+  "suggestedName": "scalar-api",
+  "name": {
+    "ja": "Scalar API",
+    "en": "Scalar API"
+  },
+  "description": {
+    "ja": "OpenAPI 3.1 / 3.0 や Swagger 仕様書を貼り付け・読み込みして、美しい API リファレンス表示とインタラクティブなリクエスト検証を行えるブラウザ完結型クライアントです。",
+    "en": "A self-contained OpenAPI & REST API reference viewer and interactive test client powered by Scalar, supporting YAML/JSON spec editing, multiple themes, and zero external CDN calls."
+  },
+  "badge": {
+    "ja": "すぐ使える",
+    "en": "Ready"
+  },
+  "iconUrl": "icon.svg"
+}

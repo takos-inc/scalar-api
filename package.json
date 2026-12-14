@@ -1,0 +1,21 @@
+{
+  "name": "scalar-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Self-contained OpenAPI & REST API Reference and Interactive Client powered by @scalar/api-reference.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "prepare:vendor": "node -e \"const fs=require('fs');fs.mkdirSync('public/vendor',{recursive:true});fs.copyFileSync('node_modules/@scalar/api-reference/dist/browser/standalone.js','public/vendor/scalar-api-reference.js');\"",
+    "build": "npm run prepare:vendor && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@scalar/api-reference": "1.88.0",
+    "js-yaml": "5.6.0"
+  },
+  "devDependencies": {
+    "vite": "8.4.2"
+  }
+}
