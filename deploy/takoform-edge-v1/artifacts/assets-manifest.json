@@ -1,0 +1,40 @@
+{
+  "files": [
+    {
+      "path": "assets/icon-BPDhd-wc.svg",
+      "url": "https://raw.githubusercontent.com/takos-inc/scalar-api/df9e3a3e250406b4a2493bae157021ca83e8df79/deploy/takoform-edge-v1/artifacts/assets/assets/icon-BPDhd-wc.svg",
+      "sha256": "3e307246793c2dbec81831a78def0eb835566c5a02a6fad538191d9146697e81",
+      "mediaType": "image/svg+xml"
+    },
+    {
+      "path": "assets/index-Cne-D57M.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/scalar-api/df9e3a3e250406b4a2493bae157021ca83e8df79/deploy/takoform-edge-v1/artifacts/assets/assets/index-Cne-D57M.js",
+      "sha256": "111f46c0cf16ed52dfcd60d74fe73d7155b4e156be2461c6b6f51ae2027cf721",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/index-L8rynYMG.css",
+      "url": "https://raw.githubusercontent.com/takos-inc/scalar-api/df9e3a3e250406b4a2493bae157021ca83e8df79/deploy/takoform-edge-v1/artifacts/assets/assets/index-L8rynYMG.css",
+      "sha256": "8dbd7246116eb38f9ab0689055675fcef85ba971c8e22a267f7fa86e56732f79",
+      "mediaType": "text/css"
+    },
+    {
+      "path": "icon.svg",
+      "url": "https://raw.githubusercontent.com/takos-inc/scalar-api/df9e3a3e250406b4a2493bae157021ca83e8df79/deploy/takoform-edge-v1/artifacts/assets/icon.svg",
+      "sha256": "3e307246793c2dbec81831a78def0eb835566c5a02a6fad538191d9146697e81",
+      "mediaType": "image/svg+xml"
+    },
+    {
+      "path": "index.html",
+      "url": "https://raw.githubusercontent.com/takos-inc/scalar-api/df9e3a3e250406b4a2493bae157021ca83e8df79/deploy/takoform-edge-v1/artifacts/assets/index.html",
+      "sha256": "448c0385bc92d64db858667af87f511e6b9edf2db4692a9fccfc1db841804432",
+      "mediaType": "text/html"
+    },
+    {
+      "path": "vendor/scalar-api-reference.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/scalar-api/df9e3a3e250406b4a2493bae157021ca83e8df79/deploy/takoform-edge-v1/artifacts/assets/vendor/scalar-api-reference.js",
+      "sha256": "48304cd12df6acc37f06fd9ba49b8c7099f1cc37663fa2c0be2c510413fd6537",
+      "mediaType": "application/javascript"
+    }
+  ]
+}
